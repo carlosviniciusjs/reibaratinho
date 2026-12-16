@@ -3,8 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Rei Baratinho | As Melhores Ofertas da Internet</title>
-    <meta name="description" content="Sou o rei baratinho, procuro pra você as melhores ofertas nas principais plataformas: Shopee, Mercado Livre, Magalu, Amazon e te envio tudo pelo nosso grupo gratuito no whatapp.">
+    
+    <!-- SEO Primário para Google -->
+    <title>Rei Baratinho | Melhores Ofertas e Promoções no WhatsApp (Shopee, Amazon, Magalu e Mercado Livre)</title>
+    <meta name="description" content="Sou o Rei Baratinho! Encontre diariamente os melhores descontos, cupons e ofertas relâmpago da Shopee, Mercado Livre, Magalu e Amazon gratuitamente no nosso grupo VIP do WhatsApp.">
+    <meta name="keywords" content="Rei Baratinho, ofertas, promoções, descontos, cupons, grupo de ofertas WhatsApp, Shopee, Mercado Livre, Magalu, Amazon, achadinhos">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Rei Baratinho">
+    <meta name="theme-color" content="#09090b">
+    <link rel="icon" type="image/png" href="assets/rei-baratinho.png">
+    <link rel="apple-touch-icon" href="assets/rei-baratinho.png">
+
+    <!-- Open Graph / WhatsApp / Instagram / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rei Baratinho">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Rei Baratinho | Melhores Ofertas e Promoções no WhatsApp">
+    <meta property="og:description" content="Entre grátis no grupo VIP do Rei Baratinho e receba todos os dias as melhores ofertas e cupons da Shopee, Mercado Livre, Magalu e Amazon!">
+    <meta property="og:image" content="assets/rei-baratinho.png">
+    <meta property="og:image:alt" content="Mascote Rei Baratinho com coroa dourada e óculos escuros">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rei Baratinho | Melhores Ofertas e Promoções no WhatsApp">
+    <meta name="twitter:description" content="Receba diariamente as melhores ofertas e descontos da Shopee, Mercado Livre, Magalu e Amazon gratuitamente no WhatsApp.">
+    <meta name="twitter:image" content="assets/rei-baratinho.png">
+
+    <!-- Dados Estruturados JSON-LD (Schema.org para Rich Snippets no Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "#website",
+          "name": "Rei Baratinho",
+          "description": "Comunidade gratuita de ofertas, promoções e cupons da Shopee, Mercado Livre, Magalu e Amazon no WhatsApp.",
+          "inLanguage": "pt-BR"
+        },
+        {
+          "@type": "Organization",
+          "@id": "#organization",
+          "name": "Rei Baratinho",
+          "description": "Sou o rei baratinho, procuro pra você as melhores ofertas nas principais plataformas: Shopee, Mercado Livre, Magalu, Amazon e te envio tudo pelo nosso grupo gratuito no whatapp.",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "assets/rei-baratinho.png"
+          },
+          "sameAs": [
+            "https://whatsapp.com/channel/0029VbEC7Bu2UPBQ731tGO0z"
+          ]
+        }
+      ]
+    }
+    </script>
     
     <!-- Carregamento do Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -27,79 +79,84 @@
         }
     </script>
 </head>
-<body class="bg-neutral-950 text-neutral-100 font-sans antialiased h-[100dvh] w-full overflow-hidden flex flex-col justify-center items-center p-3 sm:p-5 relative select-none selection:bg-amber-500 selection:text-neutral-950">
+<body class="bg-[#09090b] text-neutral-100 font-sans antialiased h-[100dvh] w-screen overflow-hidden flex flex-col justify-center items-center p-2 sm:p-4 relative select-none selection:bg-amber-500 selection:text-neutral-950">
 
     <!-- Efeitos visuais de fundo (Brilho Dourado e Vermelho Real) -->
-    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
-        <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-red-600/15 rounded-full blur-[120px]"></div>
-        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[450px] h-[250px] bg-amber-500/10 rounded-full blur-[110px]"></div>
-    </div>
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0 bg-[radial-gradient(ellipse_at_top,_rgba(220,38,38,0.16),_transparent_55%),radial-gradient(ellipse_at_bottom,_rgba(245,158,11,0.12),_transparent_60%),linear-gradient(180deg,_#09090b_0%,_#121010_50%,_#09090b_100%)]" aria-hidden="true"></div>
 
-    <!-- Container Principal Centralizado e Ajustado à Altura da Tela -->
-    <main class="relative z-10 w-full max-w-md mx-auto flex flex-col items-center justify-center max-h-full">
+    <!-- Container Principal Ocupando Quase Toda a Tela (95% largura x 94% altura) -->
+    <main class="relative z-10 w-[95vw] max-w-5xl h-[94dvh] mx-auto flex flex-col items-center justify-center">
         
-        <!-- Card Principal Estilo Link-in-Bio Premium -->
-        <div class="w-full bg-neutral-900/90 backdrop-blur-xl border border-amber-500/25 rounded-3xl px-5 py-[clamp(1rem,3vh,2rem)] sm:px-8 shadow-[0_20px_50px_rgba(0,0,0,0.85)] text-center flex flex-col items-center justify-between transition-all duration-300">
+        <!-- Card Principal Estilo Link-in-Bio Expandido -->
+        <section aria-labelledby="titulo-principal" class="w-full h-full bg-neutral-900/90 backdrop-blur-xl border-2 border-amber-500/35 rounded-[2rem] px-5 py-[clamp(1rem,3vh,2.5rem)] sm:px-10 md:px-16 shadow-[0_25px_70px_rgba(0,0,0,0.92),0_0_50px_rgba(245,158,11,0.08)] text-center flex flex-col items-center justify-evenly transition-all duration-300">
             
-            <!-- Tag / Selo Superior -->
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-400 text-[clamp(0.65rem,1.5vh,0.75rem)] font-semibold uppercase tracking-wider mb-[clamp(0.6rem,2vh,1.25rem)]">
-                <span>👑</span>
-                <span>Comunidade VIP de Ofertas</span>
-            </div>
+            <!-- Cabeçalho Semântico (Selo, Mascote e Título H1) -->
+            <header class="flex flex-col items-center gap-[clamp(0.75rem,2vh,1.4rem)] shrink-0">
+                <!-- Tag / Selo Superior -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400 text-[clamp(0.75rem,1.8vh,0.95rem)] font-bold uppercase tracking-wider shrink-0">
+                    <span aria-hidden="true">👑</span>
+                    <span>Comunidade VIP de Ofertas</span>
+                </div>
 
-            <!-- Foto do Mascote Centralizada, Pequena e Escalonada -->
-            <div class="relative mx-auto w-[clamp(5.5rem,17vh,8.75rem)] h-[clamp(5.5rem,17vh,8.75rem)] mb-[clamp(0.6rem,2vh,1.25rem)] group shrink-0">
-                <!-- Brilho externo ao redor da foto -->
-                <div class="absolute -inset-1 bg-gradient-to-tr from-red-600 via-amber-500 to-yellow-400 rounded-full blur opacity-60 group-hover:opacity-90 transition duration-500"></div>
-                
-                <!-- Imagem Principal (assets/rei-baratinho.png) com fallback -->
-                <img 
-                    src="assets/rei-baratinho.png" 
-                    alt="Mascote Rei Baratinho com coroa e óculos escuros apontando para você"
-                    onerror="this.onerror=null; this.src='https://placehold.co/320x320/171717/F59E0B?text=Rei+Baratinho+%F0%9F%91%91';"
-                    class="relative w-full h-full object-cover rounded-full border-[3px] border-amber-400 shadow-xl bg-neutral-900 transform transition-transform duration-300 group-hover:scale-[1.03]"
-                >
-            </div>
+                <!-- Foto do Mascote Centralizada e Proporcionalmente Maior -->
+                <figure class="relative mx-auto w-[clamp(145px,27vh,265px)] h-[clamp(145px,27vh,265px)] group shrink-0">
+                    <!-- Brilho externo ao redor da foto -->
+                    <div class="absolute -inset-1.5 bg-gradient-to-tr from-red-600 via-amber-500 to-yellow-400 rounded-full blur-md opacity-70 group-hover:opacity-95 transition duration-500" aria-hidden="true"></div>
+                    
+                    <!-- Imagem Principal (assets/rei-baratinho.png) com fallback -->
+                    <img 
+                        src="assets/rei-baratinho.png" 
+                        alt="Mascote Rei Baratinho usando coroa dourada de ofertas e óculos escuros apontando para você"
+                        width="400"
+                        height="400"
+                        fetchpriority="high"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x400/171717/F59E0B?text=Rei+Baratinho+%F0%9F%91%91';"
+                        class="relative w-full h-full object-cover rounded-full border-4 border-amber-400 shadow-2xl bg-neutral-900 transform transition-transform duration-300 group-hover:scale-[1.03]"
+                    >
+                </figure>
 
-            <!-- Título Principal -->
-            <h1 class="text-[clamp(1.35rem,3.4vh,1.875rem)] leading-tight font-extrabold tracking-tight bg-gradient-to-r from-amber-300 via-amber-500 to-orange-500 bg-clip-text text-transparent mb-[clamp(0.5rem,1.8vh,1rem)]">
-                Rei Baratinho
-            </h1>
+                <!-- Título Principal Impactante -->
+                <h1 id="titulo-principal" class="text-[clamp(1.85rem,4.8vh,3.25rem)] leading-none font-extrabold tracking-tight bg-gradient-to-r from-amber-300 via-amber-500 to-red-500 bg-clip-text text-transparent shrink-0">
+                    Rei Baratinho
+                </h1>
+            </header>
 
             <!-- Texto de Apresentação Exato -->
-            <p class="text-neutral-300 text-[clamp(0.84rem,2vh,1rem)] leading-[1.45] font-normal mb-[clamp(0.85rem,2.6vh,1.5rem)]">
-                Sou o <strong class="text-white font-semibold">rei baratinho</strong>, procuro pra você as melhores ofertas nas principais plataformas: 
+            <p class="max-w-3xl text-neutral-200 text-[clamp(1rem,2.45vh,1.5rem)] leading-[1.45] sm:leading-[1.55] font-normal px-1">
+                Sou o <strong class="text-white font-bold">rei baratinho</strong>, procuro pra você as melhores ofertas nas principais plataformas: 
                 <span class="text-orange-400 font-semibold">Shopee</span>, 
                 <span class="text-yellow-400 font-semibold">Mercado Livre</span>, 
                 <span class="text-sky-400 font-semibold">Magalu</span>, 
                 <span class="text-amber-300 font-semibold">Amazon</span> 
-                e te envio tudo pelo nosso grupo gratuito no whatapp. Venha fazer parte da nossa comunidade
+                e te envio tudo pelo nosso <span class="text-[#25D366] font-semibold">grupo gratuito no whatapp</span>. Venha fazer parte da nossa comunidade
             </p>
 
-            <!-- Botão Oficial do WhatsApp -->
-            <a 
-                href="https://whatsapp.com/channel/0029VbEC7Bu2UPBQ731tGO0z" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                aria-label="Entrar no Grupo do Rei Baratinho no WhatsApp"
-                class="group relative w-full inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] active:scale-[0.98] text-neutral-950 font-extrabold text-[clamp(0.95rem,2.3vh,1.15rem)] py-[clamp(0.65rem,1.8vh,0.95rem)] px-5 rounded-2xl shadow-[0_10px_25px_-5px_rgba(37,211,102,0.45)] hover:shadow-[0_15px_30px_-5px_rgba(37,211,102,0.65)] transition-all duration-200 cursor-pointer shrink-0"
-            >
-                <!-- Logo SVG Oficial do WhatsApp -->
-                <svg class="w-[clamp(1.25rem,3vh,1.65rem)] h-[clamp(1.25rem,3vh,1.65rem)] fill-current transition-transform duration-200 group-hover:scale-110" viewBox="0 0 448 512" aria-hidden="true">
-                    <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
-                </svg>
-                
-                <!-- Texto ao lado do logo -->
-                <span class="tracking-wide lowercase">grupo</span>
-            </a>
+            <!-- Bloco do Botão Oficial do WhatsApp + Rodapé Discreto -->
+            <footer class="w-full max-w-xl flex flex-col items-center gap-[clamp(0.5rem,1.5vh,1rem)] shrink-0">
+                <a 
+                    href="https://whatsapp.com/channel/0029VbEC7Bu2UPBQ731tGO0z" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    aria-label="Entrar no grupo gratuito de ofertas do Rei Baratinho no WhatsApp"
+                    class="group relative w-full inline-flex items-center justify-center gap-3.5 bg-[#25D366] hover:bg-[#1ebe5d] active:scale-[0.98] text-neutral-950 font-extrabold text-[clamp(1.15rem,2.8vh,1.6rem)] py-[clamp(0.85rem,2.2vh,1.35rem)] px-8 rounded-2xl shadow-[0_12px_30px_-5px_rgba(37,211,102,0.5)] hover:shadow-[0_18px_40px_-5px_rgba(37,211,102,0.75)] transition-all duration-200 cursor-pointer"
+                >
+                    <!-- Logo SVG Oficial do WhatsApp -->
+                    <svg class="w-[clamp(1.5rem,3.6vh,2.1rem)] h-[clamp(1.5rem,3.6vh,2.1rem)] fill-current transition-transform duration-200 group-hover:scale-110" viewBox="0 0 448 512" aria-hidden="true">
+                        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                    </svg>
+                    
+                    <!-- Texto ao lado do logo -->
+                    <span class="tracking-wide lowercase">grupo</span>
+                </a>
 
-            <!-- Informação auxiliar discreta -->
-            <p class="mt-[clamp(0.5rem,1.4vh,0.85rem)] text-[clamp(0.68rem,1.5vh,0.75rem)] text-neutral-500 flex items-center justify-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-[#25D366] animate-pulse"></span>
-                Acesso 100% gratuito • Ofertas atualizadas diariamente
-            </p>
+                <!-- Informação auxiliar discreta -->
+                <p class="text-[clamp(0.75rem,1.7vh,0.9rem)] text-neutral-400 flex items-center justify-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#25D366] animate-pulse" aria-hidden="true"></span>
+                    <span>Acesso 100% gratuito • Ofertas atualizadas diariamente</span>
+                </p>
+            </footer>
 
-        </div>
+        </section>
 
     </main>
 
